@@ -1,0 +1,25 @@
+# Binaries for programs
+/bin/
+/*.[56789ao]
+*.exe
+*.exe~
+*.dl_[0-9a-f]
+
+# Object files and libraries
+*.o
+*.a
+
+# Folders
+pkg/    # Packaging metadata, can be ignored in most cases
+
+# Test artifacts
+*[._]test
+*.out
+
+# Editor/IDE specific files
+.idea/          # For GoLand/IntelliJ - uncomment if you wish to ignore the entire folder
+.vscode/        # For VS Code
+.DS_Store       # For macOS
+
+# Project-specific files and directories that should not be committed
+# vendor/         # Uncomment to ignore the vendor directory if using manual vendoring
